@@ -1,0 +1,8 @@
+1. Dataset source link:
+   https://www.kaggle.com/datasets/adammaus/predicting-churn-for-bank-customers
+
+2. Google Drive presentation/video link:
+   https://drive.google.com/file/d/1rENSLcj3pXSowzBf79kZf3ZPCaG4QHKS/view?usp=drive_link
+
+3. Other relevant links:
+   Google Colab notebook: <paste your shared Colab link here>
